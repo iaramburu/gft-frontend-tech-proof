@@ -1,0 +1,38 @@
+@use '../styles/variables' as *;
+
+.product-detail-container {
+  padding: 2rem;
+
+  &-name {
+    font-size: 1.3rem;
+  }
+
+  &-desc {
+    font-size: .9rem;
+  }
+
+  &-action {
+    cursor: pointer;
+    text-transform: uppercase;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &-back {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    button {
+      cursor: pointer;
+      transition: background-color 500ms ease, color 500ms ease;
+
+      &:hover {
+        background-color: rgba(0, 0, 0, .7);
+        color: $secondary-font-color;
+      }
+    }
+  }
+}

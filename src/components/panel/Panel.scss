@@ -1,0 +1,52 @@
+@use '../../styles/variables' as *;
+
+.panel {
+
+    &.show {
+
+        .panel-overlay {
+            height: 100%;
+            width: 100%;
+        }
+
+        .panel-container {
+            right: 0;
+        }
+    }
+
+    &-overlay {
+        background-color: rgba(0, 0, 0, .6);
+        left: 0;
+        position: fixed;
+        top: 0;
+        transition: height 0.3s ease-out, width 0.3s ease-out;
+    }
+
+    &-container {
+        background-color: #fafafa;
+        bottom: 0;
+        box-shadow: -3px 0 6px rgba(40, 40, 40, 0.3);
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+        position: fixed;
+        right: -320px;
+        top: 0;
+        transition: right 0.3s ease-out;
+        width: 320px;
+
+        .panel-close {
+            display: flex;
+            justify-content: flex-end;
+
+            .close-button {
+                background-color: transparent;
+                border: 0 none;
+            }
+        }
+
+        .panel-content {
+        }
+    }
+}

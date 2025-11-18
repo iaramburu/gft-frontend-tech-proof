@@ -1,0 +1,13 @@
+@use '../../styles/variables' as *;
+
+.send-panel {
+
+    &.title {
+        font-size: 1.1rem;
+        text-transform: uppercase;
+    }
+
+    &.desc {
+        font-size: .9rem;
+    }
+}

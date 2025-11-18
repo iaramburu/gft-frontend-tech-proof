@@ -1,0 +1,13 @@
+@use '../styles/variables' as *;
+
+.home-container {
+  padding: 2rem;
+
+  input {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #000;
+    outline: none;
+    width: 100%;
+  }
+}
