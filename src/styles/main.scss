@@ -1,0 +1,33 @@
+@use 'variables' as *;
+
+body {
+  color: $primary-font-color;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  width: 100wh;
+}
+
+header {
+  background-color: $secondary-background-color;
+  height: $header-height;
+  min-height: $header-height;
+  display: flex;
+  padding: 0.5rem;
+
+  a {
+
+    img {
+      height: 100%;
+    }
+  }
+}
+
+main {
+  background-color: $primary-background-color;
+  flex-grow: 1;
+  overflow-y: auto;
+}
